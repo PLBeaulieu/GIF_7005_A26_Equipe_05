@@ -1,0 +1,2 @@
+﻿variante,n_caracteristiques,k,n_clusters,bruit,silhouette_UMAP,silhouette_caract,ARI_stabilite,ARI_video_exclue,n_clusters_min_max,JS_train_val,AMI_MART_val,homogeneite_val,F1_Running,F1_Grooming,F1_Rearing,F1_Interacting,CP_F1_Running,CP_F1_Grooming,CP_F1_Rearing,CP_F1_Interacting,CP_F1_macro,CP_F1_macro_supervise,n_candidats,couverture_other,dependance_lieu
+bbox,66,4,17,0.679,0.583,0.188,0.554,0.447,16–19,0.201,0.17,0.262,0.652,0.549,0.0,0.0,0.727,0.778,0.449,0.0,0.488,0.785,5,0.28,0.171

@@ -1,0 +1,3 @@
+﻿,n_clusters,bruit,silhouette,davies_bouldin,calinski_harabasz,dbcv
+UMAP,17,0.714,0.572,0.609,42713.793,
+caractéristiques,17,0.714,0.174,1.533,1975.902,

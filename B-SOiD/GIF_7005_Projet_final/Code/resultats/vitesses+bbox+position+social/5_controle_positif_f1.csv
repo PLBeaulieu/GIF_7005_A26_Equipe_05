@@ -1,0 +1,6 @@
+﻿,F1 non supervisé,F1 supervisé (référence),clusters associés,frames val
+Running,0.926,0.969,"17, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30",5520
+Grooming,0.747,0.942,"5, 6, 7, 8, 12, 13, 14, 15, 16",6916
+Rearing,0.493,0.767,"1, 2, 4, 11",1864
+Interacting,0.682,0.843,"0, 3, 9, 10, 18",1736
+moyenne (macro),0.712,0.88,,16036

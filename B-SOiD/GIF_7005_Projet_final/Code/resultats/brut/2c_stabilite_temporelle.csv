@@ -1,0 +1,4 @@
+﻿,n_episodes,duree_mediane_s,transitions_par_s
+MART,21032.0,0.64,0.584
+frameshift brut,35775.0,0.36,0.993
+frameshift filtré,28444.0,0.54,0.789

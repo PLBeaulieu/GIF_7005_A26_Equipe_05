@@ -1,0 +1,3 @@
+﻿,homogeneite,completude,v_mesure,AMI,ARI
+"clusters HDBSCAN (train, sans bruit)",0.816,0.358,0.497,0.497,0.227
+forêt non supervisée (val),0.578,0.254,0.352,0.352,0.157
