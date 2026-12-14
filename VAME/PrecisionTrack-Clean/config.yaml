@@ -1,0 +1,152 @@
+# Project configurations
+Project: PrecisionTrack-Clean
+model_name: VAME
+n_cluster: 20
+pose_confidence: 0.99
+
+# Project path and videos
+project_path: 
+  /home/corenting/Documents/Documents/Maitrise_Laval/Automne2026/ML/VAME/PrecisionTrack-Clean
+video_sets:
+- 13-10-02_id00
+- 13-10-02_id01
+- 13-10-02_id02
+- 13-10-02_id03
+- 13-10-02_id05
+- 13-10-02_id06
+- 13-10-02_id07
+- 13-10-02_id08
+- 13-10-02_id09
+- 13-10-02_id10
+- 13-10-02_id12
+- 13-10-02_id13
+- 13-10-02_id14
+- 13-10-02_id15
+- 13-10-02_id16
+- 13-10-02_id17
+- 13-10-02_id18
+- 13-10-02_id22
+- 13-10-02_id23
+- 13-10-02_id25
+- 13-20-02_id00
+- 13-20-02_id01
+- 13-20-02_id02
+- 13-20-02_id03
+- 13-20-02_id05
+- 13-20-02_id06
+- 13-20-02_id07
+- 13-20-02_id08
+- 13-20-02_id09
+- 13-20-02_id10
+- 13-20-02_id12
+- 13-20-02_id13
+- 13-20-02_id14
+- 13-20-02_id15
+- 13-20-02_id16
+- 13-20-02_id17
+- 13-20-02_id18
+- 13-20-02_id22
+- 13-20-02_id23
+- 13-20-02_id25
+- 13-40-02_id00
+- 13-40-02_id02
+- 13-40-02_id03
+- 13-40-02_id05
+- 13-40-02_id07
+- 13-40-02_id08
+- 13-40-02_id09
+- 13-40-02_id10
+- 13-40-02_id12
+- 13-40-02_id13
+- 13-40-02_id14
+- 13-40-02_id15
+- 13-40-02_id16
+- 13-40-02_id17
+- 13-40-02_id18
+- 13-40-02_id22
+- 13-40-02_id23
+- 13-40-02_id25
+
+# Data
+
+# Data
+all_data: yes
+
+# Creation of train set:
+egocentric_data:
+robust: true
+iqr_factor: 4
+axis:
+savgol_filter: true
+savgol_length: 5
+savgol_order: 2
+test_fraction: 0.1
+
+# RNN model general hyperparameter:
+pretrained_model: VAME
+pretrained_weights: true
+num_features: 16
+batch_size: 256
+max_epochs: 40
+model_snapshot: 50
+model_convergence: 50
+transition_function: GRU
+beta: 1
+beta_norm: false
+zdims: 30
+learning_rate: 0.0005
+time_window: 30
+prediction_decoder: 1
+prediction_steps: 15
+noise: false
+scheduler: 1
+scheduler_step_size: 100
+scheduler_gamma: 0.2
+    #Note the optimal scheduler threshold below can vary greatly (from .1-.0001) between experiments. 
+    #You are encouraged to read the torch.optim.ReduceLROnPlateau docs to understand the threshold to use.
+scheduler_threshold:
+softplus: false
+
+# Segmentation:
+parameterization: hmm
+hmm_trained: false
+load_data: -PE-seq-clean
+individual_parameterization: false
+random_state_kmeans: 42
+n_init_kmeans: 15
+
+# Video writer:
+length_of_motif_video: 200
+
+# UMAP parameter:
+min_dist: 0.1
+n_neighbors: 200
+random_state: 42
+num_points: 30000
+
+# ONLY CHANGE ANYTHING BELOW IF YOU ARE FAMILIAR WITH RNN MODELS
+# RNN encoder hyperparamter:
+hidden_size_layer_1: 256
+hidden_size_layer_2: 256
+dropout_encoder: 0
+
+# RNN reconstruction hyperparameter:
+hidden_size_rec: 256
+dropout_rec: 0
+n_layers: 1
+
+# RNN prediction hyperparamter:
+hidden_size_pred: 256
+dropout_pred: 0
+
+# RNN loss hyperparameter:
+mse_reconstruction_reduction: sum
+mse_prediction_reduction: sum
+kmeans_loss: 30
+kmeans_lambda: 0.1
+anneal_function: linear
+kl_start: 2
+annealtime: 4
+
+# Legacy mode
+legacy: false
