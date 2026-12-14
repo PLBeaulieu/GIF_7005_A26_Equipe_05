@@ -20,35 +20,17 @@ Remise du code.
 
 
 
-\## Jeux de données
+## Jeux de données
 
+Les données sont incluses dans ce dépôt. Elles proviennent du jeu de données
+public MICE (séquentiel) de PrecisionTrack (Coulombe et al., 2025,
+https://doi.org/10.21203/rs.3.rs-7721935/v1), disponible ici :
+https://drive.google.com/drive/folders/1WcDkX-92X6SCgZPAZXFyDc6EGUzU0Onq
 
+Emplacements dans le dépôt :
+- `B-SOiD/GIF_7005_Projet_final/Jeux de données/`
+- `Figure 4 - Affiche/donnees/keypoints/`
+- `VAME/PrecisionTrack-Clean/videos/pose_estimation/`
+- `VAME/PrecisionTrack-Clean/data/` (données prétraitées par VAME)
 
-Les jeux de données ne sont pas inclus dans ce dépôt.
-
-Pour les obtenir, veuillez contacter les membres de l'équipe, ils demanderont la permission de partager les données aux personnes concernées
-
-
-
-Une fois les données reçues, placez-les aux emplacements suivants :
-
-
-
-| Données | Emplacement |
-
-|---|---|
-
-| Données B-SOiD | `B-SOiD/GIF\_7005\_Projet\_final/Jeux de données/` |
-
-| Points clés pour la figure 4 | `Figure 4 - Affiche/donnees/keypoints/` |
-
-| Estimations de pose (CSV) pour VAME | `VAME/PrecisionTrack-Clean/videos/pose\_estimation/` |
-
-| Données prétraitées VAME | `VAME/PrecisionTrack-Clean/data/` |
-
-
-
-Les données prétraitées VAME (`data/`) peuvent aussi être regénérées à partir
-
-des CSV de `pose\_estimation/` en relançant le prétraitement de VAME.
-
+Les vidéos générées (`.avi`) ne sont pas incluses en raison de leur taille.

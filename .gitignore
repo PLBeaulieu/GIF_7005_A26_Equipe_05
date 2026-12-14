@@ -1,9 +1,3 @@
-# --- Jeux de données (disponibles sur demande, voir README) ---
-/B-SOiD/GIF_7005_Projet_final/Jeux de données/
-/Figure 4 - Affiche/donnees/keypoints/
-/VAME/PrecisionTrack-Clean/data/
-/VAME/PrecisionTrack-Clean/videos/pose_estimation/
-
 # --- Vidéos générées (trop lourdes pour GitHub) ---
 *.avi
 *.mp4
@@ -18,3 +12,4 @@ venv/
 .DS_Store
 Thumbs.db
 desktop.ini
+.idea/
