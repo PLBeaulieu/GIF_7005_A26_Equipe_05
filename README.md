@@ -16,7 +16,7 @@ Remise du code.
 
 \- `BFA/` : analyse avec BFA
 
-\- `keypoint-Moseq/` : analyse avec keypoint-Moseq
+\- `Keypoint-MoSeq/` : analyse avec Keypoint-MoSeq
 
 \- `Figure 4 - Affiche/` : code pour générer la figure 4 de l'affiche
 
