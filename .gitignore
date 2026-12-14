@@ -13,3 +13,4 @@ venv/
 Thumbs.db
 desktop.ini
 .idea/
+**/checkpoint.h5

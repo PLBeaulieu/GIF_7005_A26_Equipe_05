@@ -1,0 +1,132 @@
+
+
+#==================== ANATOMY =====================#
+
+# used to access columns in the keypoint data
+bodyparts:
+- snout
+- left_ear
+- right_ear
+- centroid
+- left_hip
+- right_hip
+- tail_base
+- tail_tag
+
+# determines the subset of bodyparts to use for modeling and the order in which they are represented
+use_bodyparts:
+- snout
+- left_ear
+- right_ear
+- centroid
+- left_hip
+- right_hip
+- tail_base
+- tail_tag
+
+# used for visualization only
+skeleton:
+- - snout
+  - centroid
+- - snout
+  - left_ear
+- - snout
+  - right_ear
+- - left_ear
+  - right_ear
+- - centroid
+  - left_hip
+- - centroid
+  - right_hip
+- - left_hip
+  - right_hip
+- - centroid
+  - tail_base
+- - tail_base
+  - tail_tag
+
+# used to initialize heading
+anterior_bodyparts:
+- snout
+
+# used to initialize heading
+posterior_bodyparts:
+- tail_base
+
+
+#==================== FITTING =====================#
+
+# upper bound of uniform noise added to the keypoint coordinates by `format_data`; this is used to regularize the model
+added_noise_level: 0.1
+
+# number of frames used to fit the PCA model during initialization
+PCA_fitting_num_frames: 1000000
+
+# used to define outliers for interpolation when the model is initialized
+conf_threshold: 0.5
+
+
+#================== HYPER PARAMS ==================#
+
+# parameters to convert neural net likelihoods to error size priors
+error_estimator:
+  intercept: 0.25
+  slope: -0.5
+
+# keypoint observation hyperparameters
+obs_hypparams:
+  nu_s: 5
+  nu_sigma: 100000.0
+  sigmasq_0: 0.1
+  sigmasq_C: 0.1
+
+# autoregressive hyperparameters
+ar_hypparams:
+  K_0_scale: 10.0
+  S_0_scale: 0.01
+  latent_dim: 5
+  nlags: 3
+
+# transition hyperparameters
+trans_hypparams:
+  alpha: 5.7
+  gamma: 1000.0
+  kappa: 1000000.0
+  num_states: 100
+
+# centroid movement hyperparameters
+cen_hypparams:
+  sigmasq_loc: 27.39482307434082
+
+
+#===================== OTHER ======================#
+
+# text that follows the video's filename in each recording name, such as 'DLC' for DeepLabCut output; when set, a video only matches recordings whose names start with its filename followed by this text (see `util.find_matching_videos`)
+recording_name_suffix: ''
+
+# set to True if some videos hold more than one recording (e.g. several animals tracked in one video); silences the warning about videos matched to several recordings
+shared_videos: false
+
+# whether to print progress messages during fitting
+verbose: false
+
+# pseudocount used to regularize neural network confidences
+conf_pseudocount: 0.001
+
+# directory with videos from which keypoints were derived (used for calibration, grid movies and `check_videos`)
+video_dir: ''
+
+# colormap used for visualization; see `matplotlib.colormaps` for options
+keypoint_colormap: autumn
+
+# whether to whiten principal components; used to initialize the latent pose trajectory `x`
+whiten: true
+
+# whether to keep the heading angle fixed; this should only be True if the pose is constrained to a narrow range of angles, e.g. a headfixed mouse.
+fix_heading: false
+
+# frames per second of the video recordings
+fps: 28
+
+# multiplier for the distance-to-medoid threshold used by `outlier_removal`; higher values remove fewer keypoints
+outlier_scale_factor: 6.0
